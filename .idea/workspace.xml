@@ -4,27 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="208526ff-8f64-4c69-9703-2634e31a905a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/javascript-amazon-project/data/cart.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/javascript-amazon-project/scratch.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/javascript-amazon-project/scripts/amazon.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-amazon-project/amazon.html" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-amazon-project/amazon.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-amazon-project/data/products.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-amazon-project/data/products.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/06-booleans.html" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/06-booleans.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-13/data/products.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-13/data/products.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-13/scripts/amazon.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-13/scripts/amazon.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-14/data/products.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-14/data/products.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-14/scripts/amazon.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-14/scripts/amazon.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-15/data/products.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-15/data/products.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-15/scripts/amazon.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-15/scripts/amazon.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-16/data/products.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-16/data/products.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-16/scripts/amazon.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-16/scripts/amazon.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-17/data/products.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-17/data/products.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-17/scripts/amazon.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-17/scripts/amazon.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-18/data/products.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-18/data/products.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-18/scripts/amazon.js" beforeDir="false" afterPath="$PROJECT_DIR$/javascript-full-course/2-copy-of-code/lesson-18/scripts/amazon.js" afterDir="false" />
-    </list>
+    <list default="true" id="208526ff-8f64-4c69-9703-2634e31a905a" name="Changes" comment="generating HTML in JavaScript" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -107,11 +87,24 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1777229573560</updated>
-      <workItem from="1777229576805" duration="14467000" />
+      <workItem from="1777229576805" duration="14769000" />
     </task>
+    <task id="LOCAL-00001" summary="generating HTML in JavaScript">
+      <option name="closed" value="true" />
+      <created>1777244288041</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1777244288041</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="generating HTML in JavaScript" />
+    <option name="LAST_COMMIT_MESSAGE" value="generating HTML in JavaScript" />
   </component>
 </project>
