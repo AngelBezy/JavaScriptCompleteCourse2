@@ -61,7 +61,13 @@ document.querySelector(".js-products-grid").innerHTML = productsHtml;
 const btnList = document.querySelectorAll(".js-add-to-cart");
 btnList.forEach((button) => {
     button.addEventListener("click", () => {
-        console.log(button.dataset);
+        const productName = button.dataset;
+        cartItems.push(
+            {
+                productName: productName,
+                quantity: 1
+            }
+        );
     });
 });
 
