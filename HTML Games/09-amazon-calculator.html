@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Projects</title>
+    <style>
+        .js-calc-input {
+            background-color: white;
+            width: 120px;
+            border-radius: 20px;
+            padding: 5px;
+            border: groove black;
+            color: green;
+        }
+        .js-subscribe-btn {
+            background-color: green;
+            width: 120px;
+            border: #fdfdfb;
+            padding: 10px 15px;
+            border-radius: 20px;
+            color: white;
+            cursor: pointer;
+        }
+        .js-subscribe-btn:hover {
+            opacity: 0.8;
+            transform: scale(1.05);
+            /* Optional: nice hover effect */
+            /*transition: all 0.3s ease;*/
+        }
+        #js-subscribe-btn.clicked {
+            background-color: #e74c3c;
+        }
+        .js-calc-cost-btn {
+            background-color: blue;
+            border: yellow;
+            padding: 5px;
+            border-radius: 20px;
+            color: white;
+            cursor: pointer;
+
+        }
+        .js-calc-cost-btn:hover {
+            opacity: 0.8;
+            transform: scale(1.05);
+            /* Optional: nice hover effect */
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+
+
+<body>
+<!--    <p>YouTube Subscribe Button</p>-->
+
+    <button class="js-subscribe-btn" id="myBtn" onclick="changeBtnElement();
+    " >Subscribe</button>
+    <p>Amazon Shipping Calculator</p>
+    <label>
+        <input class="js-calc-input" placeholder="Enter Total Cost"
+               onkeydown=" if (event.key === 'Enter'){
+            calculateCost();
+        }">
+    </label>
+    <button class="js-calc-cost-btn" onclick="calculateCost()">Calculate</button>
+    <p class="js-cost-plus-ship"></p>
+
+<script>
+    function calculateCost(){
+        const costInputElem = document.querySelector(".js-calc-input");
+        let costValue = Number(costInputElem.value);
+        if (costValue > 0 && costValue < 100){
+            costValue += 10;
+        } else costValue += 0;
+        document.querySelector(".js-cost-plus-ship").innerHTML = `
+        Total plus Shipping $${costValue}`
+    }
+    function changeBtnElement() {
+        let btnElement = document.querySelector(".js-subscribe-btn").innerHTML
+         if (btnElement === "Subscribe"){
+             document.querySelector(".js-subscribe-btn").innerHTML = "Subscribed";
+             // btnElement.classList.add("is-subscribed");
+         } else document.querySelector(".js-subscribe-btn").innerHTML = "Subscribe";
+        // btnElement.classList.remove("is-subscribed");
+    }
+
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Button Color Change</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+
+        button {
+            background-color: #04f304;
+            width: 160px;
+            margin: 10px;
+            padding: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border: 3px solid #09be09;
+            border-radius: 15px;
+            transition: background-color 0.3s; /* Smooth transition */
+        }
+        button:hover {
+            background-color: #05850e;
+            transform: scale(1.08);
+        }
+        button:active {
+            opacity: 0.08;
+        }
+
+        /* Styles for Method 3 (Class Toggle) */
+        .highlight {
+            background-color: red !important;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<h3>Method 3: Toggle CSS Class</h3>
+<button id="autoPlayBtn" class="js-auto-play">Start Auto Play</button>
+<button id="simpleBtn" class="js-simple-btn">Please Click Me.</button>
+</body>
+<script src="js/12-advanced-functions.js"></script>
+</html>

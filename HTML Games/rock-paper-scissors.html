@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="css/12-rock-paper-scissors.css">
+</head>
+<body>
+<div id="gameDiv">
+    <p id="title">Rock Paper Scissors</p>
+
+    <div id="movesDiv">
+        <img class="js-player-move" id="playerMove" src="Rock%20Paper%20Scissors%20Game/images/blank.png" alt="">
+        <img class="js-pc-move" id="pcMove" src="Rock%20Paper%20Scissors%20Game/images/blank.png" alt="">
+    </div>
+    <p id="playersID"><label>YOU</label> &nbsp;· · · VS · · ·&nbsp; <label>Computer</label></p>
+    <p id="rounds" class="js-rounds">Round: 0</p>
+    <p id="roundResult" class="js-round-resul"></p>
+    <p id="scoreBoard" class="js-score"></p>
+    <p id="playerChoices">
+        <button id="rockBtn" class="js-rock-btn">
+            <img id="rockImage" class="js-rock-image" src="Rock%20Paper%20Scissors%20Game/images/Rock.png" alt="Rock">
+        </button>
+        <button id="paperBtn" class="js-paper-btn">
+            <img id="paperImage" class="js-paper-image" src="Rock%20Paper%20Scissors%20Game/images/Paper.png" alt="Paper">
+        </button>
+        <button id="scissorsBtn" class="js-scissors-btn">
+            <img id="scissorsImage" class="js-scissors-image" src="Rock%20Paper%20Scissors%20Game/images/Scissors.png" alt="Scissors">
+        </button>
+    </p>
+    <p id="resetParagraph">
+        <button id="resetBtn" class="js-reset-btn">
+            Reset Score
+        </button>
+        <button id="autoPlayBtn" class="js-auto-play-btn">
+            Start Auto Play
+        </button>
+    </p>
+</div>
+
+</body>
+<script src="js/12-rock-paper-scissoors.js"></script>
+</html>

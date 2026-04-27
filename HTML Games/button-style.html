@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .js-subscribe-btn {
+            padding: 15px 25px;
+            background-color: green;/*#3498db;*/
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            border-style: double;
+            border-radius: 50px;
+            width: 180px;
+            cursor: pointer;
+        }
+        .js-subscribe-btn:hover {
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+        .js-cost-input {
+            padding-left: 10px;
+            background-color: white;
+            color: green;
+            font-size: 22px;
+            /*font-weight: bold;*/
+            border-style: double;
+            border-radius: 5px;
+            width: 100px;
+        }
+        .js-calc-shipping-btn {
+            padding: 10px;
+            background-color: blue;
+            color: green;
+            font-weight: bold;
+            border-style: double;
+            border-radius: 20px;
+            width: 90px;
+        }
+        .js-subscribe-btn:hover{
+            opacity: 0.8;
+            transform: scale(1.05);
+        }
+        .js-subscribe-btn.active {
+            background-color: #e74c3c;
+        }
+    </style>
+
+    <meta charset="UTF-8">
+    <title>Variable</title>
+</head>
+<body>
+<h3>YouTube Subscribe Button.</h3>
+<button class="js-subscribe-btn" id="myBtn" onclick="changeState();">Subscribe</button>
+<p>Megatronix VAT Calculator.</p>
+<label for="ship-calc">
+    <input placeholder="Item Cost." onkeydown="
+    if (event.key === 'Enter'){calculateCost()}
+" class="js-cost-input" id="ship-calc">
+</label>
+<button onclick="calculateCost()" class="js-calc-shipping-btn">Calculate</button>
+<p class="js-cost-display"></p>
+
+    <script>
+        document.getElementById("myBtn").addEventListener("click", function () {
+            this.classList.toggle("active");
+        });
+        function changeState(){
+            const subsBtnElemenr = document.querySelector(".js-subscribe-btn").innerHTML
+            if (subsBtnElemenr === "Subscribe"){
+                document.querySelector(".js-subscribe-btn").innerHTML = "Subscribed";
+            }
+            else document.querySelector(".js-subscribe-btn").innerHTML = "Subscribe";
+            console.log();
+        }
+        function calculateCost(){
+            const costInputElement = document.querySelector(".js-cost-input");
+            let cost = Number(costInputElement.value)
+            if (cost > 100){
+                document.querySelector(".js-cost-display").innerHTML = `
+                Total Cost plus VAT: $${(cost + cost * .15).toFixed(2)}c`
+            }
+            else document.querySelector(".js-cost-display").innerHTML = `
+            Total Cost Tax Free : $${(cost += 0)} `
+        }
+    </script>
+</body>
+</html>

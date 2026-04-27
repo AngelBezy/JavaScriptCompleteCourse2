@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f5f7fb;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    /*padding: 10px;*/
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#title {
+    font-weight: bold;
+    font-size: clamp(22px, 4vw, 32px);
+    color: blue;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.todo-form {
+    display: grid;
+    grid-template-columns: 1fr 180px 120px;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#inputElem,
+#datetElem {
+    width: 100%;
+    padding: 10px;
+    background-color: white;
+    color: green;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+
+#add2ListBtn {
+    width: 100%;
+    padding: 10px;
+    background-color: #1bce1b;
+    color: white;
+    border: none;
+    border-radius: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#add2ListBtn:hover {
+    background-color: #05850e;
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+#add2ListBtn:active {
+    transform: scale(0.98);
+}
+
+#todoListDiv {
+    display: grid;
+    gap: 10px;
+}
+
+.todo-item {
+    display: grid;
+    grid-template-columns: 1fr 140px 90px;
+    gap: 10px;
+    align-items: center;
+    background: #eef4ff;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.todo-name {
+    word-break: break-word;
+    font-size: 16px;
+}
+
+.todo-date {
+    color: #333;
+    font-size: 15px;
+}
+
+.deleteTodoBtn {
+    width: 100%;
+    padding: 8px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.deleteTodoBtn:hover {
+    background-color: #f31414;
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+.deleteTodoBtn:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 600px) {
+    .todo-form {
+        grid-template-columns: 1fr;
+    }
+
+    .todo-item {
+        grid-template-columns: 1fr;
+    }
+
+    .todo-date,
+    .deleteTodoBtn {
+        width: 100%;
+    }
+
+    #title {
+        line-height: 1.3;
+    }
+}

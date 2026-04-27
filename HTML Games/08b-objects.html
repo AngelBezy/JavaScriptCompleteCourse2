@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rock Paper Scissors</title>
+  <style>
+    .reset-btn {
+
+    }
+    .rock-button {
+      /* Remove default button styling */
+      border: none;
+      padding: 0;
+      cursor: pointer;
+
+      /* Size of the button */
+      width: 50px;
+      height: 50px;
+
+      /* Image as background */
+      background-image: url("Rock Paper Scissors/red-rock.png");
+      background-size: cover;        /* or contain */
+      background-position: center;
+      background-repeat: no-repeat;
+
+      /* Optional: nice hover effect */
+      transition: all 0.3s ease;
+    }
+    .rock-button:hover {
+      opacity: 0.8;
+      transform: scale(1.05);
+    }
+    .paper-button {
+      /* Remove default button styling */
+      border: none;
+      padding: 0;
+      cursor: pointer;
+
+      /* Size of the button */
+      width: 50px;
+      height: 50px;
+
+      /* Image as background */
+      background-image: url("Rock Paper Scissors/green-paper.png");
+      background-size: cover;        /* or contain */
+      background-position: center;
+      background-repeat: no-repeat;
+
+      /* Optional: nice hover effect */
+      transition: all 0.3s ease;
+    }
+    .paper-button:hover {
+      opacity: 0.8;
+      transform: scale(1.05);
+    }
+    .scissors-button {
+      /* Remove default button styling */
+      border: none;
+      padding: 0;
+      cursor: pointer;
+
+      /* Size of the button */
+      width: 50px;
+      height: 50px;
+
+      /* Image as background */
+      background-image: url("Rock Paper Scissors/blue-cissors.png");
+      background-size: cover;        /* or contain */
+      background-position: center;
+      background-repeat: no-repeat;
+
+      /* Optional: nice hover effect */
+      transition: all 0.3s ease;
+    }
+    .scissors-button:hover {
+      opacity: 0.8;
+      transform: scale(1.05);
+    }
+  </style>
+
+</head>
+<body>
+<button class="purple-btn" onclick="
+
+totalScore.wins = 0;
+totalScore.losses = 0;
+totalScore.ties = 0;
+">Reset Score
+</button>
+<button class="rock-button" onclick="playerMove('Rock')" aria-label="Rock"></button>
+<button class="paper-button" onclick="playerMove('Paper')" aria-label="Paper"></button>
+<button class="scissors-button" onclick="playerMove('Scissors')" aria-label="Scissors"></button>
+
+<button class="yellow-btn" onclick="
+alert(`Total Score out of ${10} moves:\n\n
+You won:   ${totalScore.wins},  Lost: ${totalScore.losses}  and ${totalScore.ties} tie(s)`)
+console.log(totalScore)
+">Total Score
+</button>
+
+<script>
+  let totalScore = JSON.parse(localStorage.getItem("savedScore")) || {
+    wins: 0, losses: 0, ties: 0
+  };
+
+  function playerMove(yourChoice){
+    pcMove = pickPcMove();
+    let score = '';
+    if (yourChoice === "Rock"){
+      if (pcMove === 'rock'){
+        score = 'It\'s a tie';
+      }
+      else if (pcMove === 'paper'){
+        score = 'You Lose';
+      }
+      else if (pcMove === 'scissors'){
+        score = 'You Win';
+      }
+    }
+    else if ('Paper'){
+      if (pcMove === 'rock'){
+        score = 'You Win';
+      }
+      else if (pcMove === 'paper'){
+        score = 'It\'s a tie';
+      }
+      else if (pcMove === 'scissors'){
+        score = 'You Lose';
+      }
+    }
+    else if ("Scissors"){
+      if (pcMove === 'rock'){
+        score = 'You Lose';
+      }
+      else if (pcMove === 'paper'){
+        score = 'You Win';
+      }
+      else if (pcMove === 'scissors'){
+        score = 'It\'s a tie';
+      }
+    } if (score === "You Win"){
+      totalScore.wins++;
+    } else if (score === "You Lose"){
+      totalScore.losses++;
+    } else if (score === 'It\'s a tie'){
+      totalScore.ties++;
+    } alert(`You chose: ${yourChoice}. The PC chose: ${pcMove}. \nScore: ${score}`);
+    localStorage.setItem(savedScore, JSON.stringify(totalScore));
+  }
+
+  function pickPcMove(){
+    let pcMove = '';
+    const num = Math.random();
+
+    if (num >= 0 < 1 / 3){
+      pcMove = 'rock';
+    }
+    else if (num >= 1/3 < 2 / 3){
+      pcMove = 'paper';
+    }
+    else if (num >= 2/3 <= 1){
+      pcMove = 'scissors';
+    }
+    return pcMove
+  }
+</script>
+</body>
+</html>

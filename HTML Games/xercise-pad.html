@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Objects</title>
+    <style>
+
+    </style>
+</head>
+<body>
+<script>
+    const arr1 = ([3, 6, -5, 8, 12].filter((value, index) => {
+        return value >= 0;
+    }));
+    // One line filter function
+    const arr2 = ([3, 6, -5, 8, 12].filter(value => value >= 0));
+
+    const newArr = (arr1.map((value, index) => {
+        return `${index + 1}. ${value * 5}`;
+    }));
+    console.log(newArr)
+    
+    // One line map function
+    const newArr2 = (arr1.map((value, index) => `${index + 1}. ${value * 5}`));
+    console.log(newArr2)
+
+</script>
+</body>
+</html>

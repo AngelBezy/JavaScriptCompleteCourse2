@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Paper Rock Scissors</title>
+</head>
+<body>
+    <h3>Rock  Paper  Scissors </h3>
+
+    <button onclick="
+    const num = Math.random();
+    let pcMove = '';
+
+    if (num >= 0 && num < 1 / 3){
+        pcMove = 'rock';
+    }
+    else if (num >= 1/3 && num < 2 / 3){
+        pcMove = 'paper';
+    }
+    else if (num >= 2/3 && num === 1){
+        pcMove = 'scissors';
+    }
+    let score = '';
+
+    if (pcMove === rock){
+        scores = 'It\'s a tie';
+    }
+    else if (pcMove === paper){
+        scores = 'You Loose';
+    }
+    else if (pcMove === 'scissors'){
+        scores = 'You Win';
+    }
+    alert(`You picked the Rock. the PC picked ${pcMove}\n${score}`);
+    ">Rock</button>
+
+<!--<button onclick="-->
+<!--    const num = Math.random();-->
+<!--    let pcMove = '';-->
+
+<!--    if (num >= 0 && num < 1 / 3){-->
+<!--        pcMove = rock;-->
+<!--    }-->
+<!--    else if (num >= 1/3 && num < 2 / 3){-->
+<!--        pcMove = paper;-->
+<!--    }-->
+<!--    else if (num >= 2/3 && num === 1){-->
+<!--        pcMove = 'scissors';-->
+<!--    }-->
+<!--    let score = '';-->
+
+<!--    if (pcMove === rock){-->
+<!--        scores = 'You Win';-->
+<!--    }-->
+<!--    else if (pcMove === paper){-->
+<!--        scores = 'It\'s a tie';-->
+<!--    }-->
+<!--    else if (pcMove === 'scissors'){-->
+<!--        scores = 'You Loose';-->
+<!--    }-->
+<!--      alert(`You picked the Paper. the PC picked ${pcMove}\n${score}`);-->
+<!--    ">Paper</button>-->
+
+<!--<button onclick="-->
+<!--    const num = Math.random();-->
+<!--    let pcMove = '';-->
+
+<!--    if (num >= 0 && num < 1 / 3){-->
+<!--        pcMove = rock;-->
+<!--    }-->
+<!--    else if (num >= 1/3 && num < 2 / 3){-->
+<!--        pcMove = paper;-->
+<!--    }-->
+<!--    else if (num >= 2/3 && num === 1){-->
+<!--        pcMove = 'scissors';-->
+<!--    }-->
+<!--    let score = '';-->
+
+<!--    if (pcMove === rock){-->
+<!--        scores = 'You Loose';-->
+<!--    }-->
+<!--    else if (pcMove === paper){-->
+<!--        scores = 'You Win';-->
+<!--    }-->
+<!--    else if (pcMove === 'scissors'){-->
+<!--        scores = 'It\'s a tie';-->
+<!--    }-->
+<!--      alert(`You picked the Scissors. the PC picked ${pcMove}\n${score}`);-->
+<!--    ">Scissors</button>-->
+
+    <script>
+        // const rock = "✊";
+        // const paper = "✋";
+        // const scissors = "✌️";
+    </script>
+</body>
+</html>

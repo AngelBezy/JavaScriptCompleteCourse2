@@ -1,0 +1,251 @@
+
+    /* ============== BASE STYLES ============== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ======= Applicable to the Entire Page ======= */
+body {
+    background-color: #0a0a0a;
+    color: white;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ============== MAIN CONTAINER ============== */
+#gameDiv {
+    max-width: 1250px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ============== TITLE ============== */
+#title {
+    color: #fff200;
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+    width: 100%;
+}
+
+/* ============== MOVES DISPLAY ============== */
+#movesDiv {
+    width: 100%;
+    max-width: 1250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: clamp(20px, 8vw, 80px);
+    margin: 20px auto;
+    padding: 10px;
+    flex-wrap: wrap;
+    row-gap: 15px;
+}
+
+#playerMove, #pcMove {
+    height: clamp(100px, 20vw, 180px);
+    width: auto;
+    object-fit: contain;
+    background-color: #1a1a1a;
+    border: 4px double blue;
+    border-radius: 20px;
+    max-width: 45%;
+}
+
+#playersID {
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: bold;
+    width: 100%;
+    word-spacing: clamp(2px, 1vw, 8px);
+}
+
+/* ============== SCORE BOARD ============== */
+#scoreBoard {
+    padding: 10px;
+    text-align: center;
+    font-size: clamp(1rem, 3vw, 1.35rem);
+    width: 100%;
+}
+
+/* ============== ROUND INFO ============== */
+#rounds {
+    text-align: center;
+    font-size: clamp(1.1rem, 3.5vw, 1.6rem);
+    margin: 10px 0;
+    width: 100%;
+}
+
+#roundResult {
+    text-align: center;
+    font-size: clamp(1.4rem, 5vw, 2.3rem);
+    font-weight: bold;
+    min-height: clamp(30px, 6vw, 50px);
+    width: 100%;
+}
+
+/* ============== PLAYER CHOICES ============== */
+#playerChoices {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: clamp(10px, 3vw, 25px);
+    margin: clamp(15px, 4vw, 35px) 0;
+    width: 100%;
+}
+
+/* Choice buttons (shared styles) */
+#rockBtn, #paperBtn, #scissorsBtn {
+    background-color: transparent;
+    border: 3px solid blue;
+    margin: 5px;
+    padding: clamp(8px, 2vw, 10px);
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.12s ease, opacity 0.12s ease, background-color 0.12s ease, border-color 0.12s ease;
+    /* Prevent tap highlight on mobile */
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+#rockBtn:hover, #paperBtn:hover, #scissorsBtn:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+#rockBtn:active, #paperBtn:active, #scissorsBtn:active {
+    background-color: #040580;
+    border-color: lightblue;
+    transform: scale(1.05);
+}
+
+/* Button Images */
+#rockImage, #paperImage, #scissorsImage {
+    height: clamp(28px, 5vw, 34px);
+    width: clamp(28px, 5vw, 34px);
+    display: block;
+}
+
+/* ============== RESET BUTTON ============== */
+#resetParagraph {
+    text-align: center;
+    margin-top: clamp(20px, 4vw, 40px);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#resetBtn, #autoPlayBtn {
+    width: clamp(140px, 25vw, 170px);
+    background-color: blue;
+    color: white;
+    border: 3px solid #04f304;
+    border-radius: 50px;
+    margin: 5px;
+    padding: clamp(8px, 2vw, 10px);
+    font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+#resetBtn:hover, #autoPlayBtn:hover {
+    background-color: #05850e;
+    transform: translateY(-3px);
+}
+
+#resetBtn:active, #autoPlayBtn:active {
+    background-color: #c22;
+    border-color: #f55;
+    transform: scale(0.96);
+}
+
+/* ============== MEDIA QUERIES ============== */
+@media (max-width: 480px) {
+    #gameDiv {
+        padding: 10px;
+    }
+
+    #movesDiv {
+        column-gap: 15px;
+    }
+
+    #playerMove, #pcMove {
+        height: 90px;
+        border-width: 3px;
+        border-radius: 14px;
+        max-width: 42%;
+    }
+
+    #playersID {
+        font-size: 0.95rem;
+    }
+
+    #playerChoices {
+        gap: 12px;
+        margin: 20px 0;
+    }
+
+    #rockBtn, #paperBtn, #scissorsBtn {
+        padding: 8px;
+        border-radius: 20px;
+    }
+
+    #rockImage, #paperImage, #scissorsImage {
+        height: 26px;
+        width: 26px;
+    }
+
+    #resetParagraph {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #resetBtn, #autoPlayBtn {
+        width: 80%;
+        max-width: 220px;
+    }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+    #playerMove, #pcMove {
+        height: 130px;
+        max-width: 40%;
+    }
+
+    #movesDiv {
+        column-gap: 40px;
+    }
+}
+
+/* Landscape phones */
+@media (max-height: 500px) and (orientation: landscape) {
+    #movesDiv {
+        margin: 10px auto;
+    }
+
+    #playerMove, #pcMove {
+        height: 80px;
+    }
+
+    #playerChoices {
+        margin: 10px 0;
+    }
+
+    #resetParagraph {
+        margin-top: 15px;
+    }
+}

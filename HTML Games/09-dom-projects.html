@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Projects</title>
+</head>
+<body>
+<p>YouTube Subscribe Button</p>
+<button onclick="
+changeBtnText();
+" class="js-subscribe-button">Subscribe
+</button>
+<button class="js-button-elem">Button Element</button>
+<button onclick="createButton()">Button Creator</button>
+<script>
+    function changeBtnText(){
+        const buttonElement = document.querySelector('.js-subscribe-button');
+        if (buttonElement.innerHTML === 'Subscribe'){
+            buttonElement.innerHTML = 'Subscribed';
+        } else {
+            buttonElement.innerHTML = 'Subscribe';
+        }
+    }
+    function createButton(){
+        document.body.innerHTML = <button>Subscribe</button>;
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Page</title>
+</head>
+    <style>
+        #subscribeBtn {
+            width: 120px;
+            padding: 7px;
+            font-size: 16px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.2s;
+            background-color: #1de52e;
+            color: white;
+            font-weight: bold;
+        }
+        #subscribeBtn:hover {
+             opacity: 0.8;
+             transform: scale(1.05);
+             /* Optional: nice hover effect */
+             /*transition: all 0.3s ease;*/
+         }
+        /* While button is being pressed */
+        #subscribeBtn:active {
+            background-color: #05850e;
+            transform: scale(0.95);
+        }
+        /* After button has been clicked (toggled state) */
+        #subscribeBtn.clicked {
+            background-color: #f31414;
+        }
+        #subscribeBtn:active {
+             background-color: #05850e;
+             transform: scale(0.95);
+         }
+        #costInput {
+            background-color: white;
+            width: 90px;
+            border-radius: 5px;
+            padding: 5px;
+            border: double black;
+            color: green;
+        }
+        #calculateCostBtn {
+            background-color: white;
+            width: 90px;
+            border-radius: 5px;
+            padding: 5px;
+            border: groove black;
+            color: green;
+        }
+        #calculateCostBtn:hover {
+            opacity: 0.8;
+            transform: scale(1.05);
+            /* Optional: nice hover effect */
+            transition: all 0.3s ease;
+        }
+        #calculateCostBtn:active {
+            background-color: #040580;
+            transform: scale(0.95);
+        }
+        /* After button has been clicked (toggled state)
+        #calculateCostBtn.clicked {
+            background-color: #f31414;
+        }*/
+    </style>
+<body>
+<button class="js-subscribe-btn" id="subscribeBtn" onclick="changeState()">Subscribe</button>
+<p>Amazon Shipping Calculator</p>
+<label>
+    <input id="costInput" class="js-calc-input" placeholder="Enter Total Cost"
+           onkeydown=" if (event.key === 'Enter'){
+            calculateCost();
+        }">
+</label>
+<button class="js-calc-cost-btn" id="calculateCostBtn" onclick="calculateCost()">Calculate</button>
+<p class="js-cost-plus-ship"></p>
+<script>
+    const button = document.getElementById('js-subscribe-btn');
+
+    button.addEventListener('click', function() {
+        // Toggle the 'clicked' class
+        this.classList.toggle('clicked');
+    });
+    function changeState() {
+        const btnElement = document.querySelector(".js-subscribe-btn").innerHTML;
+        if (btnElement === "Subscribe"){
+            document.querySelector(".js-subscribe-btn").innerHTML = "Subscribed";
+        }
+        else document.querySelector(".js-subscribe-btn").innerHTML = "Subscribe";
+    }
+    function calculateCost(){
+        const costInputElem = document.querySelector(".js-calc-input");
+        let costValue = Number(costInputElem.value);
+        if (costValue > 0 && costValue < 100){
+            costValue += 10;
+        } else costValue += 0;
+        document.querySelector(".js-cost-plus-ship").innerHTML = `
+        Total plus Shipping $${costValue}`
+    }
+</script>
+</body>
+</html>

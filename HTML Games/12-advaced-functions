@@ -1,0 +1,70 @@
+
+const btn3 = document.getElementById('autoPlayBtn');
+btn3.addEventListener('click', function() {
+    this.classList.toggle('highlight');
+    if (this.innerText === "Start Auto Play"){
+        this.innerText = "Stop Auto Play";
+    }
+    else {
+        this.innerText = "Start Auto Play";
+    }
+
+});
+const simpleBtn = document.getElementById('simpleBtn');
+simpleBtn.addEventListener('click', function() {
+    this.classList.toggle('highlight');
+    if (this.innerText === "Please Click Me."){
+        this.innerText = "You Clicked Me!";
+    }
+    else {
+        this.innerText = "Please Click Me.";
+    }
+
+});
+
+
+
+/*function greeting(){
+    console.log("Hello!");
+}
+greeting();
+const num = 2;
+const function1 = function(){
+    console.log("Hello2!");
+}
+console.log(function1());
+console.log(typeof function1());
+function1();
+
+const object1 = {
+    num: 1,
+    // fun: function greeting(){
+    fun: function (){ // Anonymous function.pl,]
+        console.log("Hello3!")
+    }
+}
+object1.fun();
+function display(param){
+    console.log(param);
+}
+display(77);
+function run(param){
+    param();
+}
+run(function(){
+    console.log("Hallo4!")
+    }
+);
+
+setTimeout(
+    function (){
+    console.log("Timeout1");
+    console.log("Timeout2");
+    }, 15000);
+console.log("Timeout33");
+setInterval(
+    function (){
+    console.log("Interview rime");
+    }, 15000);
+console.log("15 Seconds to go..!");
+ */
