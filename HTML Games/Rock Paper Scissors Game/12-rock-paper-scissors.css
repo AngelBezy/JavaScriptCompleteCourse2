@@ -103,7 +103,7 @@ body {
     width: 100%;
 }
 
-/* Choice buttons (shared styles) */
+/* ============ Choice buttons (shared styles) =========== */
 #rockBtn, #paperBtn, #scissorsBtn {
     background-color: transparent;
     border: 3px solid blue;
