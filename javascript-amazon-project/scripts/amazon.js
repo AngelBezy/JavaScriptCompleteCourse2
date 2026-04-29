@@ -58,11 +58,11 @@ productsData.forEach((product) => {
 
 document.querySelector(".js-products-grid").innerHTML = productsHtml;
 
-document.querySelectorAll(".js-add-to-cart").forEach((button) => {
+document.querySelectorAll(".js-add-to-cartItems").forEach((button) => {
     button.addEventListener("click", () => {
         const productId = button.dataset.productId;
 
-        // Look for matching cart items for accumulation
+        // Look for matching cartItems items for accumulation
         let matchingItem;
         cartItems.forEach((item) => {
             if (productId === item.productId){
@@ -80,11 +80,11 @@ document.querySelectorAll(".js-add-to-cart").forEach((button) => {
         }
         let cartQuantity = 0;
         cartItems.forEach(() => {
-            cartQuantity += item.quantity;
+            cartQuantity += 1
         });
-        document.querySelector(".js-cart-quantity").innerHTML = cartQuantity
+        console.log(cartQuantity);
+        document.querySelector(".js-cartItems-quantity").innerHTML = cartQuantity
     });
 });
 
 
-console.log(cartQuantity);

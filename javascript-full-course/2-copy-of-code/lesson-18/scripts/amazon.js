@@ -12,7 +12,7 @@ function renderProductsGrid() {
       <div class="product-container">
         <div class="product-image-container">
           <img class="product-image"
-            src="${product.image}" alt="">
+            src="${product.image}">
         </div>
 
         <div class="product-name limit-text-to-2-lines">
@@ -21,7 +21,7 @@ function renderProductsGrid() {
 
         <div class="product-rating-container">
           <img class="product-rating-stars"
-            src="${product.getStarsUrl()}" alt="">
+            src="${product.getStarsUrl()}">
           <div class="product-rating-count link-primary">
             ${product.rating.count}
           </div>
@@ -51,7 +51,7 @@ function renderProductsGrid() {
         <div class="product-spacer"></div>
 
         <div class="added-to-cart">
-          <img src="images/icons/checkmark.png" alt="">
+          <img src="images/icons/checkmark.png">
           Added
         </div>
 
@@ -63,7 +63,7 @@ function renderProductsGrid() {
     `;
   });
 
-  document.querySelector('.js-product-grid').innerHTML = productsHTML;
+  document.querySelector('.js-products-grid').innerHTML = productsHTML;
 
   function updateCartQuantity() {
     let cartQuantity = 0;

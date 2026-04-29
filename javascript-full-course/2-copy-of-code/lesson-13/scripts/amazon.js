@@ -1,6 +1,6 @@
 let productsHTML = '';
 
-product.forEach((product) => {
+products.forEach((product) => {
   productsHTML += `
     <div class="product-container">
       <div class="product-image-container">
@@ -54,7 +54,7 @@ product.forEach((product) => {
   `;
 });
 
-document.querySelector('.js-product-grid').innerHTML = productsHTML;
+document.querySelector('.js-products-grid').innerHTML = productsHTML;
 
 document.querySelectorAll('.js-add-to-cart')
   .forEach((button) => {

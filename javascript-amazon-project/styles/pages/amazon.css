@@ -138,7 +138,7 @@
   align-items: center;
   margin-bottom: 8px;
 
-  /* At first, the "Added to cart" message will
+  /* At first, the "Added to cartItems" message will
      be invisible. Use JavaScript to change the
      opacity and make it visible. */
   opacity: 0;

@@ -155,6 +155,7 @@ function pickPcMove() {
 document.getElementById("rockBtn").addEventListener("click", () => playGame("Rock"));
 document.getElementById("paperBtn").addEventListener("click", () => playGame("Paper"));
 document.getElementById("scissorsBtn").addEventListener("click", () => playGame("Scissors"));
+
 document.getElementById("resetBtn").addEventListener("click", () => resetScore());
 document.getElementById("autoPlayBtn").addEventListener("click", () => autoPlay());
 
