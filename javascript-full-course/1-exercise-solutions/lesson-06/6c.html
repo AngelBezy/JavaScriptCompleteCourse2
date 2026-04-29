@@ -1,10 +1,20 @@
 <!DOCTYPE html>
-<html>
-  <head></head>
+<html lang="en">
+  <head>
+    <title></title>
+  </head>
   <body>
-    <script>
-      const hour = 9;
-      const name = 'Simon';
+    <script type="module">
+      import dayjs from "https://unpkg.com/supersimpledev@8.5.0/dayjs/esm/index.js";
+
+      console.log();
+      const today = new Date().getDate();
+      const countDown = 17 - today;
+
+      const deliveryDate = dayjs().add(`${countDown}`, 'days');
+      // deliveryDate.format();
+      const hour = dayjs().format("H");
+      const name = 'Angel...';
 
       if (hour >= 6 && hour <= 12) {
         console.log(`Good morning ${name}!`);
@@ -13,6 +23,7 @@
       } else {
         console.log(`Good night ${name}!`);
       }
+      console.log(`Your delivery will be on:\n${deliveryDate}.`);
     </script>
   </body>
 </html>
