@@ -25,22 +25,24 @@ input, select, button {
 }
 
 .button-primary {
-  color: rgb(33, 33, 33);
-  background-color: rgb(255, 216, 20);
-  border: 1px solid rgb(252, 210, 0);
+  color: rgb(0, 0, 0);
+  font: bold 18px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background-color: rgb(27 206 27);
+  border: 1px solid rgb(7 9 252);
   border-radius: 8px;
   cursor: pointer;
-  box-shadow: 0 2px 5px rgba(213, 217, 217, 0.5);
+  box-shadow: 0 2px 5px rgba(21, 217, 217, 0.5);
 }
 
 .button-primary:hover {
-  background-color: rgb(247, 202, 0);
-  border: 1px solid rgb(242, 194, 0);
+  transform: scale(1.05);
+  background-color: rgb(5 133 14);
+  border: 1px solid rgb(7, 9, 150);
 }
 
 .button-primary:active {
-  background: rgb(255, 216, 20);
-  border-color: rgb(252, 210, 0);
+  background-color: rgb(29 229 46);
+  border: 1px solid rgb(4 243 4);
   box-shadow: none;
 }
 

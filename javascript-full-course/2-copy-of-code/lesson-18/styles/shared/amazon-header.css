@@ -88,6 +88,22 @@
   height: 40px;
   border-radius: 10px;
   flex-shrink: 0;
+  /* Prevent tap highlight on mobile */
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.search-button:hover {
+  background-color: #09be09;
+  border: 3px solid #fff200;
+  transform: scale(1.05);
+  opacity: 0.8;
+  padding-bottom: 10px;
+}
+
+.search-button:active {
+  background-color: #026e09;
+  padding-bottom: 10px;
 }
 
 .search-icon {

@@ -1,7 +1,11 @@
 .main {
   margin-top: 60px;
 }
-
+.search-bar {
+  max-width: 1250px;
+  width: 100%;
+  margin: 0 auto;
+}
 .products-grid {
   display: grid;
 
