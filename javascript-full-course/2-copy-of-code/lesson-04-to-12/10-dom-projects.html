@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="">
   <head>
     <title>DOM Projects</title>
     <style>
       body {
-        font-family: Arial;
+        font-family: Arial,sans-serif;
       }
 
       .subscribe-button {
@@ -56,9 +56,11 @@
     </button>
 
     <p>Amazon Shipping Calculator</p>
-    <input placeholder="Cost of order" class="js-cost-input cost-input" onkeydown="
-      handleCostKeydown(event);
-    ">
+    <label>
+      <input placeholder="Cost of order" class="js-cost-input cost-input" onkeydown="
+        handleCostKeydown(event);
+      ">
+    </label>
     <button onclick="
       calculateTotal();
     " class="calculate-button">Calculate</button>

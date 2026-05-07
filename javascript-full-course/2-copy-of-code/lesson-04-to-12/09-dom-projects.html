@@ -12,9 +12,11 @@
     </button>
 
     <p>Amazon Shipping Calculator</p>
-    <input placeholder="Cost of order" class="js-cost-input" onkeydown="
-      handleCostKeydown(event);
-    ">
+    <label>
+      <input placeholder="Cost of order" class="js-cost-input" onkeydown="
+        handleCostKeydown(event);
+      ">
+    </label>
     <button onclick="
       calculateTotal();
     ">Calculate</button>
