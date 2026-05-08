@@ -37,7 +37,7 @@ export function renderOrderSummary() {
 
         <div class="cart-item-details-grid">
           <img class="product-image"
-            src="${matchingProduct.image}">
+            src="${matchingProduct.image}" alt="">
 
           <div class="cart-item-details">
             <div class="product-name">
