@@ -472,7 +472,7 @@ jasmineRequire.HtmlReporter = function(j$) {
         { className: 'jasmine-debug-log' },
         createDom(
           'div',
-          { className: 'jasmine-debug-log-header' },
+          { className: 'jasmine-debug-log-header.css' },
           'Debug logs'
         ),
         createDom(
