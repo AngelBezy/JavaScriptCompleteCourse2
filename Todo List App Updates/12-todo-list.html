@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+
+    <link rel="stylesheet" href="../css/12-todo-list.css">
+</head>
+<body>
+<div class="container">
+    <p id="title">========= Daily Todo List =========</p>
+
+    <div class="todo-form">
+        <label>
+            <input
+                    id="inputElem"
+                    placeholder="Todo name"
+                    class="js-name-input"
+                    onkeydown="detectKey(event)"
+            />
+        </label>
+
+        <label>
+            <input
+                    id="datetElem"
+                    type="date"
+                    class="js-dueDate-input"
+            />
+        </label>
+
+        <button id="add2ListBtn" class="js-add-to-list-btn" onclick="addTodo()">
+            Add To List
+        </button>
+    </div>
+
+    <div class="js-todo-list-div" id="todoListDiv"></div>
+</div>
+
+<script src="12-todoList.js"></script>
+</body>
+</html>
